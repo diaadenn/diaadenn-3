@@ -1,0 +1,27 @@
+p{
+  color: red;
+}
+h1 {
+  color: gold;
+}
+.navigation-box {
+  color: rgb(87, 33, 169);
+}
+#instrument{
+  color: aqua;
+}
+[class*="st"] {
+  color: blue;
+}
+div.fact-card{
+  color: magenta;
+  font-size: 15px;
+}
+.article h2{
+  color: salmon;
+  font-size: 22px;
+}
+.article a{
+  color: rgb(30, 187, 48);
+  text-decoration: underline;
+}
